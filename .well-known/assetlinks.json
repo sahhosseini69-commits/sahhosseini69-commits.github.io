@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.sahhosseini69_commits.twa",
+        "sha256_cert_fingerprints": ["E3:39:59:E0:33:E5:9B:7D:C1:8F:5E:50:29:2A:FB:26:47:D3:02:4C:36:3D:93:73:24:6E:5C:6D:29:6C:A2:EE"]
+      }
+    }]
